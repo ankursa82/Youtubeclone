@@ -1,12 +1,11 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Project Repository path: https://github.com/ankursa82/Youtubeclone
 
-Currently, two official plugins are available:
+Open the zip folder YouTubeCloneS.zip in main branch.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Save it in your laptop. Install node modules in both Client and Server. Run the project.
 
-## Expanding the ESLint configuration
+Readme.md file path: https://github.com/ankursa82/Youtubeclone/blob/main/Client/README.md
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Also install react-router-dom, react-icons and axios.
+Also install express, mongoose, cors, bcrypt, nodemon and jsonwebtoken.
